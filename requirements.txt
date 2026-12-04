@@ -1,0 +1,13 @@
+python-dotenv
+numpy
+sounddevice
+soundfile
+assemblyai
+langchain
+langchain-google-genai
+langchain-community
+langchain-tavily
+langgraph
+rich
+ipython
+pyttsx3
